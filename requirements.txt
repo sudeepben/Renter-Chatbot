@@ -1,0 +1,23 @@
+# LangChain
+langchain==0.3.26
+langchain-core==0.3.68
+langchain-community==0.3.27
+langchain-huggingface==0.1.2
+
+# Hugging Face
+transformers==4.53.1
+sentence-transformers==5.0.0
+torch==2.7.1
+
+# FAISS
+faiss-cpu==1.11.0
+
+# PDFs
+pypdf==5.7.0
+
+# Environment
+python-dotenv==1.1.1
+
+# Utilities
+numpy==2.3.1
+pandas==2.3.1
